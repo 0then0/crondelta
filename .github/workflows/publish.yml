@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.13'
-      - uses: astral-sh/setup-uv@v10.3.2
+      - uses: astral-sh/setup-uv@v10.4.0
       - name: Check package versions and release tag
         env:
           RELEASE_TAG: ${{ github.event.release.tag_name }}
