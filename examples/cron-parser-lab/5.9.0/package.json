@@ -4,7 +4,7 @@
   "private": true,
   "description": "Disposable validation installation for CronDelta",
   "dependencies": {
-    "cron-parser": "5.9.0",
+    "cron-parser": "5.10.1",
     "luxon": "3.7.2"
   }
 }
